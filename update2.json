@@ -1,10 +1,10 @@
 {
-  "version": "1.2.1",
-  "releaseDate": "2026-11-26",
-  "notes": "Updates now download in the background and are installed only when you press Install. You can switch this off in Settings > Licence & about.",
+  "version": "1.2.2",
+  "releaseDate": "2026-11-29",
+  "notes": "A new logo for the Restaurant Edition. Your menu, orders and settings are kept.",
   "url": "https://github.com/hassanjavedawan/up24-restaurant--pos-setup/releases/latest",
-  "installerUrl": "https://github.com/hassanjavedawan/up24-restaurant--pos-setup/releases/download/v1.2.1/Up24-Sale-System-Restaurant-Edition-Setup-1.2.1.exe",
-  "sha256": "bff64ab3e37a7b174996d00355fd8138be789b7b1495cdc5d2885f975a2c44a3",
-  "size": 85163196,
-  "sig": "Byqboco4V-qBxbS2ARW_jgYSqYMJrVMlg1VEwJfMCGXUEZPqt2fGoxbKweBiH_nSSzWvn9PFJn_Niqp7Rxr5Aw"
+  "installerUrl": "https://github.com/hassanjavedawan/up24-restaurant--pos-setup/releases/download/v1.2.2/Up24-Sale-System-Restaurant-Edition-Setup-1.2.2.exe",
+  "sha256": "1e3dfd47894b9b8e58e5a8f2b539475ac77c3aeef4bf88b8f1f864271f84331f",
+  "size": 85137037,
+  "sig": "6hk-kXm6JpBi3I4cSFGmlV9hRL6KmoB6v5msGyHnqQd1yA16tEbcAtt54WSdKhEV_puPI1nd-hNuvEF2l9rhCA"
 }

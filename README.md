@@ -107,7 +107,7 @@ All screenshots use the built-in **demo data** (a made-up "Demo Restaurant"), no
 
 **Requirements:** Windows 10 or 11 (64-bit). No internet needed.
 
-1. Download the **Setup .exe** (for example `Up24-Sale-System-Restaurant-Edition-Setup-1.2.1.exe`) from the [latest release](../../releases/latest).
+1. Download the **Setup .exe** (for example `Up24-Sale-System-Restaurant-Edition-Setup-1.2.2.exe`) from the [latest release](../../releases/latest).
 2. Run it and follow the steps (you can choose the install folder).
 3. Open **Up24 Sale System Restaurant Edition** from the desktop or Start menu.
 4. The first start asks you to create the owner account and walks you through the basic settings.
