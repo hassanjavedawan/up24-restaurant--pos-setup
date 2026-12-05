@@ -1,10 +1,10 @@
 {
-  "version": "1.2.2",
-  "releaseDate": "2026-11-29",
-  "notes": "A new logo for the Restaurant Edition. Your menu, orders and settings are kept.",
+  "version": "1.2.3",
+  "releaseDate": "2026-12-06",
+  "notes": "Sizes with their own price (Small 800, Large 1,200), switch existing option groups over, and delete an option group. Your data is kept.",
   "url": "https://github.com/hassanjavedawan/up24-restaurant--pos-setup/releases/latest",
-  "installerUrl": "https://github.com/hassanjavedawan/up24-restaurant--pos-setup/releases/download/v1.2.2/Up24-Sale-System-Restaurant-Edition-Setup-1.2.2.exe",
-  "sha256": "1e3dfd47894b9b8e58e5a8f2b539475ac77c3aeef4bf88b8f1f864271f84331f",
-  "size": 85137037,
-  "sig": "6hk-kXm6JpBi3I4cSFGmlV9hRL6KmoB6v5msGyHnqQd1yA16tEbcAtt54WSdKhEV_puPI1nd-hNuvEF2l9rhCA"
+  "installerUrl": "https://github.com/hassanjavedawan/up24-restaurant--pos-setup/releases/download/v1.2.3/Up24-Sale-System-Restaurant-Edition-Setup-1.2.3.exe",
+  "sha256": "df05f1b22d5e3bdd0f724d322e3356f3740fdce69cd731a732fec045a08ff19e",
+  "size": 85141423,
+  "sig": "NZjBkV_xlY7G22LY8C5fujBMtNi4-2UXOF9xssOxPgIr2sO3oWzT8zXmOLK0MX_wiqo4lSBiYNzb0tZq2r1_DA"
 }

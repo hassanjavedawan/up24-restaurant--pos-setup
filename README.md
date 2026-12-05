@@ -44,6 +44,9 @@ All screenshots use the built-in **demo data** (a made-up "Demo Restaurant"), no
 ### Features: switch on only what you use
 ![Features](screenshots/16-features.png)
 
+### Sizes: each product has its own price for every size
+![Sizes](screenshots/17-sizes.png)
+
 ### Add all your food photos in one go: pick a folder, the app matches the files to your products by name
 ![Add photos](screenshots/09-photos.png)
 
@@ -74,7 +77,7 @@ All screenshots use the built-in **demo data** (a made-up "Demo Restaurant"), no
 - **Rider settlement:** the cash each rider holds, commission (fixed or percentage) and a settlement slip
 - Discounts by amount or percentage, with a manager's approval above the cashier limit
 - Keyboard shortcuts for a fast till, a full-screen Billing mode and an on-screen touch keyboard for the search box
-- Per-item notes, size and extras options, and deals / combos
+- Per-item notes, deals / combos, and options for **sizes** (each product has its own price for Small, Medium, Large) and **extras** (added on top)
 - Food photos on every product: pick a folder and the app matches the pictures to your products by name
 
 **Kitchen and printing**
@@ -107,7 +110,7 @@ All screenshots use the built-in **demo data** (a made-up "Demo Restaurant"), no
 
 **Requirements:** Windows 10 or 11 (64-bit). No internet needed.
 
-1. Download the **Setup .exe** (for example `Up24-Sale-System-Restaurant-Edition-Setup-1.2.2.exe`) from the [latest release](../../releases/latest).
+1. Download the **Setup .exe** (for example `Up24-Sale-System-Restaurant-Edition-Setup-1.2.3.exe`) from the [latest release](../../releases/latest).
 2. Run it and follow the steps (you can choose the install folder).
 3. Open **Up24 Sale System Restaurant Edition** from the desktop or Start menu.
 4. The first start asks you to create the owner account and walks you through the basic settings.
