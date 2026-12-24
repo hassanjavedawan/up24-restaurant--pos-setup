@@ -47,6 +47,12 @@ All screenshots use the built-in **demo data** (a made-up "Demo Restaurant"), no
 ### Sizes: each product has its own price for every size
 ![Sizes](screenshots/17-sizes.png)
 
+### Receipt styles: seven looks, shown live at your paper width, chosen in Settings
+![Receipt styles](screenshots/18-receipt-styles.png)
+
+### A table-style receipt (in English with Urdu beneath): items in a ruled table
+![Table receipt](screenshots/19-table-receipt.png)
+
 ### Add all your food photos in one go: pick a folder, the app matches the files to your products by name
 ![Add photos](screenshots/09-photos.png)
 
@@ -82,7 +88,8 @@ All screenshots use the built-in **demo data** (a made-up "Demo Restaurant"), no
 
 **Kitchen and printing**
 - Kitchen tickets that go to the right printer for each category
-- Receipts in English, Urdu or both, for 58 mm and 80 mm paper
+- Receipts in English, Urdu or both, for 58 mm and 80 mm paper, in **seven styles** (Classic, Compact, Modern, Boxed, Minimal and two table styles with borders)
+- On a thermal printer every receipt and slip is sent as a sharp **picture** of the preview, so any style, Urdu and table borders print clearly
 - A preview before receipts, table bills, khata statements, day reports and rider slips are printed
 - **Kitchen screen and token display:** on a second monitor, or on a tablet or phone on the same Wi-Fi
 - Works with ordinary Windows printers or direct ESC/POS thermal printers
@@ -110,7 +117,7 @@ All screenshots use the built-in **demo data** (a made-up "Demo Restaurant"), no
 
 **Requirements:** Windows 10 or 11 (64-bit). No internet needed.
 
-1. Download the **Setup .exe** (for example `Up24-Sale-System-Restaurant-Edition-Setup-1.2.3.exe`) from the [latest release](../../releases/latest).
+1. Download the **Setup .exe** (for example `Up24-Sale-System-Restaurant-Edition-Setup-1.2.4.exe`) from the [latest release](../../releases/latest).
 2. Run it and follow the steps (you can choose the install folder).
 3. Open **Up24 Sale System Restaurant Edition** from the desktop or Start menu.
 4. The first start asks you to create the owner account and walks you through the basic settings.

@@ -1,10 +1,10 @@
 {
-  "version": "1.2.3",
-  "releaseDate": "2026-12-06",
-  "notes": "Sizes with their own price (Small 800, Large 1,200), switch existing option groups over, and delete an option group. Your data is kept.",
+  "version": "1.2.4",
+  "releaseDate": "2026-12-24",
+  "notes": "Seven receipt styles including two table styles, sharper thermal printing (every receipt as a picture), and the Up24 line on every receipt. Your data is kept.",
   "url": "https://github.com/hassanjavedawan/up24-restaurant--pos-setup/releases/latest",
-  "installerUrl": "https://github.com/hassanjavedawan/up24-restaurant--pos-setup/releases/download/v1.2.3/Up24-Sale-System-Restaurant-Edition-Setup-1.2.3.exe",
-  "sha256": "df05f1b22d5e3bdd0f724d322e3356f3740fdce69cd731a732fec045a08ff19e",
-  "size": 85141423,
-  "sig": "NZjBkV_xlY7G22LY8C5fujBMtNi4-2UXOF9xssOxPgIr2sO3oWzT8zXmOLK0MX_wiqo4lSBiYNzb0tZq2r1_DA"
+  "installerUrl": "https://github.com/hassanjavedawan/up24-restaurant--pos-setup/releases/download/v1.2.4/Up24-Sale-System-Restaurant-Edition-Setup-1.2.4.exe",
+  "sha256": "7909aa738f0bcdfc49ad67b15f0c155c0fd1c8e730cfc1252a3bcc2edb89499c",
+  "size": 85146101,
+  "sig": "tFsLEZbbVTMyU5gGESMCIQEsbM_1zeUmX7XVoi75cuixdUfxRaC3Of3psTE2VIvp0W_eh70vIc4Pi27pMd7eBA"
 }
