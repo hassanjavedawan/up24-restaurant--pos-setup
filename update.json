@@ -1,7 +1,7 @@
 {
-  "version": "1.2.4",
-  "releaseDate": "2026-12-24",
-  "notes": "Seven receipt styles including two table styles, sharper thermal printing (every receipt as a picture), and the Up24 line on every receipt. Your data is kept.",
+  "version": "1.2.5",
+  "releaseDate": "2026-12-25",
+  "notes": "Deals list their items on the receipt and the kitchen ticket. Billing fits smaller screens, with card sizes, Popular and a tidier order panel. A fuller Dashboard.",
   "url": "https://github.com/hassanjavedawan/up24-restaurant--pos-setup/releases/latest",
-  "sig": "JnhONDxAyBRsfKmiz0aHfoAN74Z3cCW9cz3LpJ9TaIqzIxbOiCFwN6riB_LE3VaPHds-vyuyIilAr590mJWTAA"
+  "sig": "eo6GmZKgCVc5bEsnQFc_qqaPEuoTsJrjdguN3sMJHrtX4P0FdM2UwOKtiRCsFeTNYj19zLHVH3KJ37OxPwnnAw"
 }

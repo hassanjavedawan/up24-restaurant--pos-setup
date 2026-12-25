@@ -1,10 +1,10 @@
 {
-  "version": "1.2.4",
-  "releaseDate": "2026-12-24",
-  "notes": "Seven receipt styles including two table styles, sharper thermal printing (every receipt as a picture), and the Up24 line on every receipt. Your data is kept.",
+  "version": "1.2.5",
+  "releaseDate": "2026-12-25",
+  "notes": "Deals list their items on the receipt and the kitchen ticket. Billing fits smaller screens, with card sizes, Popular and a tidier order panel. A fuller Dashboard.",
   "url": "https://github.com/hassanjavedawan/up24-restaurant--pos-setup/releases/latest",
-  "installerUrl": "https://github.com/hassanjavedawan/up24-restaurant--pos-setup/releases/download/v1.2.4/Up24-Sale-System-Restaurant-Edition-Setup-1.2.4.exe",
-  "sha256": "7909aa738f0bcdfc49ad67b15f0c155c0fd1c8e730cfc1252a3bcc2edb89499c",
-  "size": 85146101,
-  "sig": "tFsLEZbbVTMyU5gGESMCIQEsbM_1zeUmX7XVoi75cuixdUfxRaC3Of3psTE2VIvp0W_eh70vIc4Pi27pMd7eBA"
+  "installerUrl": "https://github.com/hassanjavedawan/up24-restaurant--pos-setup/releases/download/v1.2.5/Up24-Sale-System-Restaurant-Edition-Setup-1.2.5.exe",
+  "sha256": "c8325691d46f7544087d77ff7b016a9274a7c0cb43c524213f0329a2707eab9a",
+  "size": 85149389,
+  "sig": "Whl9O7enOj_x4tnBBZurju-Q12xfWEN2Y00LMW7MfXpKZeNBoK0zvb382KYm6ohxiDs02o-FxOupJIcJNIutDg"
 }
