@@ -1,7 +1,7 @@
 {
-  "version": "1.2.5",
-  "releaseDate": "2026-12-25",
-  "notes": "Deals list their items on the receipt and the kitchen ticket. Billing fits smaller screens, with card sizes, Popular and a tidier order panel. A fuller Dashboard.",
+  "version": "1.2.6",
+  "releaseDate": "2026-12-31",
+  "notes": "Import your whole menu with sizes and deals. Delete products, deals and empty categories.",
   "url": "https://github.com/hassanjavedawan/up24-restaurant--pos-setup/releases/latest",
-  "sig": "eo6GmZKgCVc5bEsnQFc_qqaPEuoTsJrjdguN3sMJHrtX4P0FdM2UwOKtiRCsFeTNYj19zLHVH3KJ37OxPwnnAw"
+  "sig": "WVhf2dz6Q0sZtQMNmECSjy2SZPrAv3hv5nzSY5Y5uFvgXN0F6NjtJSYUhcdl1uKZJhja-swcwfTr9Up7-lnsDQ"
 }
