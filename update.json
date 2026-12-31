@@ -1,7 +1,7 @@
 {
-  "version": "1.2.6",
+  "version": "1.2.7",
   "releaseDate": "2026-12-31",
-  "notes": "Import your whole menu with sizes and deals. Delete products, deals and empty categories.",
+  "notes": "Food photos show properly on Billing and Tables, and every category is visible without scrolling.",
   "url": "https://github.com/hassanjavedawan/up24-restaurant--pos-setup/releases/latest",
-  "sig": "WVhf2dz6Q0sZtQMNmECSjy2SZPrAv3hv5nzSY5Y5uFvgXN0F6NjtJSYUhcdl1uKZJhja-swcwfTr9Up7-lnsDQ"
+  "sig": "u_k9Z9ssvAX2Zko4a_F3hxQOvAgowmBCUKnXUR7eVFa6JTpzegt1Aham79MvpJRo70eASSXCf_7bmWbw4obvAg"
 }
