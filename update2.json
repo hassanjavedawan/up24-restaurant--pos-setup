@@ -1,10 +1,10 @@
 {
-  "version": "1.2.7",
+  "version": "1.2.8",
   "releaseDate": "2026-12-31",
-  "notes": "Food photos show properly on Billing and Tables, and every category is visible without scrolling.",
+  "notes": "Type a discount right on the Charge screen, on Billing and on a table's bill.",
   "url": "https://github.com/hassanjavedawan/up24-restaurant--pos-setup/releases/latest",
-  "installerUrl": "https://github.com/hassanjavedawan/up24-restaurant--pos-setup/releases/download/v1.2.7/Up24-Sale-System-Restaurant-Edition-Setup-1.2.7.exe",
-  "sha256": "140ac92b3e88e4f9192989f30c3f573df059250cedbcb3256409ce8abafe2472",
-  "size": 85152539,
-  "sig": "U6HgEBI2pCFPEtonD3BuoUtPF_LGVGGV6xq5FbXC9RI9RXjLN7GavMqFAj4FXmq4LGpnp8nsSvVkOPW15iRMCA"
+  "installerUrl": "https://github.com/hassanjavedawan/up24-restaurant--pos-setup/releases/download/v1.2.8/Up24-Sale-System-Restaurant-Edition-Setup-1.2.8.exe",
+  "sha256": "24412fb7930ee2bf6a87790103ecb2437e616f60c28379cb7a68a777382fc286",
+  "size": 85151960,
+  "sig": "rWWtK9VZmj67U5TQ-FE6xjmCRbAIxKLU-iRw5khqnoniPa_F5s4wnABWStoTl4Q3jDFVdw2-SZUkUalcPF8LDw"
 }
