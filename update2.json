@@ -1,10 +1,10 @@
 {
-  "version": "1.2.8",
-  "releaseDate": "2026-12-31",
-  "notes": "Type a discount right on the Charge screen, on Billing and on a table's bill.",
+  "version": "1.3.0",
+  "releaseDate": "2027-01-02",
+  "notes": "Your restaurant on an Android phone, one restaurant on several phones and computers (Cloud), and backups as one zip file.",
   "url": "https://github.com/hassanjavedawan/up24-restaurant--pos-setup/releases/latest",
-  "installerUrl": "https://github.com/hassanjavedawan/up24-restaurant--pos-setup/releases/download/v1.2.8/Up24-Sale-System-Restaurant-Edition-Setup-1.2.8.exe",
-  "sha256": "24412fb7930ee2bf6a87790103ecb2437e616f60c28379cb7a68a777382fc286",
-  "size": 85151960,
-  "sig": "rWWtK9VZmj67U5TQ-FE6xjmCRbAIxKLU-iRw5khqnoniPa_F5s4wnABWStoTl4Q3jDFVdw2-SZUkUalcPF8LDw"
+  "installerUrl": "https://github.com/hassanjavedawan/up24-restaurant--pos-setup/releases/download/v1.3.0/Up24-Sale-System-Restaurant-Edition-Setup-1.3.0.exe",
+  "sha256": "8b551b4982df17e1c1c0ffed20b4e49e36d0071327c528e5957aed05b77e77ce",
+  "size": 85186528,
+  "sig": "hFKiFhgd5x8o_xBxES3n72am9cw9oTd68Vv5Rw0s2icqNbHuJrUeQYNakc75imZm_-ko5M-INwd66_zOHHwFAQ"
 }
